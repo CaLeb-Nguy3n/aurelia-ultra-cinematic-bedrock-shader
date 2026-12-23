@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:client_biome": {
+    "description": {
+      "identifier": "minecraft:plains"
+    },
+    "components": {
+      "minecraft:sky_color": {
+        "sky_color": "#7BA4FF"
+      },
+      "minecraft:fog_appearance": {
+        "fog_identifier": "aurelia_cinematic:fog_overworld_default"
+      },
+      "minecraft:water_appearance": {
+        "surface_color": "#2A7DB8",
+        "surface_opacity": 0.681
+      },
+      "minecraft:atmosphere_identifier": {
+        "atmosphere_identifier": "aurelia_cinematic:overworld_atmosphere"
+      },
+      "minecraft:lighting_identifier": {
+        "lighting_identifier": "aurelia_cinematic:overworld_lighting"
+      },
+      "minecraft:color_grading_identifier": {
+        "color_grading_identifier": "aurelia_cinematic:overworld_color_grading"
+      },
+      "minecraft:water_identifier": {
+        "water_identifier": "aurelia_cinematic:water_overworld_temperate"
+      }
+    }
+  }
+}

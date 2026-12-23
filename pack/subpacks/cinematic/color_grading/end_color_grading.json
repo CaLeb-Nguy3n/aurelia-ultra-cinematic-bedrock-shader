@@ -1,0 +1,104 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:color_grading_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:end_color_grading"
+    },
+    "color_grading": {
+      "midtones": {
+        "enabled": true,
+        "contrast": [
+          1.108,
+          1.096,
+          1.132
+        ],
+        "gain": [
+          1.0424,
+          1.03,
+          1.0794
+        ],
+        "gamma": [
+          1.0,
+          1.0,
+          0.988
+        ],
+        "offset": [
+          0.0024,
+          0.0012,
+          0.006
+        ],
+        "saturation": [
+          1.048,
+          1.024,
+          1.144
+        ]
+      },
+      "highlights": {
+        "enabled": true,
+        "highlightsMin": 1.55,
+        "contrast": [
+          1.036,
+          1.024,
+          1.048
+        ],
+        "gain": [
+          1.024,
+          1.012,
+          1.06
+        ],
+        "gamma": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "saturation": [
+          0.976,
+          0.976,
+          1.048
+        ]
+      },
+      "shadows": {
+        "enabled": true,
+        "shadowsMax": 0.25,
+        "contrast": [
+          1.048,
+          1.036,
+          1.072
+        ],
+        "gain": [
+          1.024,
+          1.012,
+          1.072
+        ],
+        "gamma": [
+          0.964,
+          0.976,
+          0.952
+        ],
+        "offset": [
+          0.0072,
+          0.006,
+          0.0132
+        ],
+        "saturation": [
+          0.952,
+          0.952,
+          1.096
+        ]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 7100.0,
+        "type": "color_temperature"
+      }
+    },
+    "tone_mapping": {
+      "operator": "aces"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:client_biome": {
+    "description": {
+      "identifier": "minecraft:hell"
+    },
+    "components": {
+      "minecraft:sky_color": {
+        "sky_color": "#2E120E"
+      },
+      "minecraft:fog_appearance": {
+        "fog_identifier": "aurelia_cinematic:fog_nether_wastes"
+      },
+      "minecraft:water_appearance": {
+        "surface_color": "#6E3A2A",
+        "surface_opacity": 0.7921
+      },
+      "minecraft:atmosphere_identifier": {
+        "atmosphere_identifier": "aurelia_cinematic:nether_atmosphere"
+      },
+      "minecraft:lighting_identifier": {
+        "lighting_identifier": "aurelia_cinematic:nether_lighting"
+      },
+      "minecraft:color_grading_identifier": {
+        "color_grading_identifier": "aurelia_cinematic:nether_color_grading"
+      },
+      "minecraft:water_identifier": {
+        "water_identifier": "aurelia_cinematic:water_nether_minimal"
+      }
+    }
+  }
+}

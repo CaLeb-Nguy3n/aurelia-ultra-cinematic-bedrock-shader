@@ -1,0 +1,173 @@
+{
+  "dimension": "overworld",
+  "biomes": [
+    {
+      "biome_id": "minecraft:plains",
+      "file_stem": "plains",
+      "sky_color": "#7BA4FF",
+      "water_surface_color": "#2A7DB8",
+      "water_surface_transparency": 0.58,
+      "fog_id": "aurelia_cinematic:fog_overworld_default",
+      "water_profile": "overworld_temperate",
+      "distance_fog": {
+        "air": { "fog_start": 0.72, "fog_end": 1.0, "fog_color": "#B8D6F0", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 38.0, "fog_color": "#1E5E8A", "render_distance_type": "fixed" },
+        "weather": { "fog_start": 0.25, "fog_end": 0.85, "fog_color": "#738394", "render_distance_type": "render" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0045,
+        "air_zero_height": 176.0,
+        "air_max_height": 62.0,
+        "air_scattering": [0.015, 0.018, 0.024],
+        "air_absorption": [0.001, 0.001, 0.001],
+        "water_max_density": 0.14,
+        "water_scattering": [0.014, 0.028, 0.038],
+        "water_absorption": [0.16, 0.068, 0.052]
+      }
+    },
+    {
+      "biome_id": "minecraft:desert",
+      "file_stem": "desert",
+      "sky_color": "#94BFFF",
+      "water_surface_color": "#2E92B5",
+      "water_surface_transparency": 0.62,
+      "fog_id": "aurelia_cinematic:fog_overworld_desert",
+      "water_profile": "overworld_warm",
+      "distance_fog": {
+        "air": { "fog_start": 0.62, "fog_end": 1.0, "fog_color": "#E6CFA6", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 42.0, "fog_color": "#226F8C", "render_distance_type": "fixed" },
+        "weather": { "fog_start": 0.28, "fog_end": 0.88, "fog_color": "#B8A586", "render_distance_type": "render" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0068,
+        "air_zero_height": 165.0,
+        "air_max_height": 64.0,
+        "air_scattering": [0.026, 0.021, 0.014],
+        "air_absorption": [0.0015, 0.002, 0.003],
+        "water_max_density": 0.12,
+        "water_scattering": [0.016, 0.032, 0.04],
+        "water_absorption": [0.15, 0.06, 0.048]
+      }
+    },
+    {
+      "biome_id": "minecraft:snowy_plains",
+      "file_stem": "snowy_plains",
+      "sky_color": "#7AA8E8",
+      "water_surface_color": "#245C8F",
+      "water_surface_transparency": 0.54,
+      "fog_id": "aurelia_cinematic:fog_overworld_snow",
+      "water_profile": "overworld_cold",
+      "distance_fog": {
+        "air": { "fog_start": 0.64, "fog_end": 1.0, "fog_color": "#C4D9F0", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 32.0, "fog_color": "#194366", "render_distance_type": "fixed" },
+        "weather": { "fog_start": 0.18, "fog_end": 0.72, "fog_color": "#A4B8CE", "render_distance_type": "render" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0058,
+        "air_zero_height": 170.0,
+        "air_max_height": 64.0,
+        "air_scattering": [0.016, 0.021, 0.028],
+        "air_absorption": [0.001, 0.001, 0.0005],
+        "water_max_density": 0.16,
+        "water_scattering": [0.012, 0.022, 0.036],
+        "water_absorption": [0.18, 0.078, 0.054]
+      }
+    },
+    {
+      "biome_id": "minecraft:jungle",
+      "file_stem": "jungle",
+      "sky_color": "#74B0F0",
+      "water_surface_color": "#26998C",
+      "water_surface_transparency": 0.56,
+      "fog_id": "aurelia_cinematic:fog_overworld_jungle",
+      "water_profile": "overworld_warm",
+      "distance_fog": {
+        "air": { "fog_start": 0.58, "fog_end": 1.0, "fog_color": "#A8CCB8", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 30.0, "fog_color": "#1C6E66", "render_distance_type": "fixed" },
+        "weather": { "fog_start": 0.2, "fog_end": 0.78, "fog_color": "#6E8A7E", "render_distance_type": "render" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0075,
+        "air_zero_height": 152.0,
+        "air_max_height": 64.0,
+        "air_scattering": [0.018, 0.024, 0.02],
+        "air_absorption": [0.0015, 0.001, 0.0018],
+        "water_max_density": 0.16,
+        "water_scattering": [0.016, 0.032, 0.028],
+        "water_absorption": [0.17, 0.062, 0.074]
+      }
+    },
+    {
+      "biome_id": "minecraft:swampland",
+      "file_stem": "swampland",
+      "sky_color": "#6E8782",
+      "water_surface_color": "#456352",
+      "water_surface_transparency": 0.42,
+      "fog_id": "aurelia_cinematic:fog_overworld_swamp",
+      "water_profile": "overworld_swamp",
+      "distance_fog": {
+        "air": { "fog_start": 0.48, "fog_end": 0.96, "fog_color": "#7C9184", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 18.0, "fog_color": "#2E4739", "render_distance_type": "fixed" },
+        "weather": { "fog_start": 0.16, "fog_end": 0.7, "fog_color": "#5B6D63", "render_distance_type": "render" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0095,
+        "air_zero_height": 120.0,
+        "air_max_height": 62.0,
+        "air_scattering": [0.018, 0.022, 0.018],
+        "air_absorption": [0.003, 0.002, 0.0035],
+        "water_max_density": 0.28,
+        "water_scattering": [0.018, 0.026, 0.018],
+        "water_absorption": [0.22, 0.14, 0.24]
+      }
+    },
+    {
+      "biome_id": "minecraft:ocean",
+      "file_stem": "ocean",
+      "sky_color": "#74A8FF",
+      "water_surface_color": "#1E6CA8",
+      "water_surface_transparency": 0.64,
+      "fog_id": "aurelia_cinematic:fog_overworld_ocean",
+      "water_profile": "overworld_ocean",
+      "distance_fog": {
+        "air": { "fog_start": 0.74, "fog_end": 1.0, "fog_color": "#A8CEF0", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 46.0, "fog_color": "#144F7A", "render_distance_type": "fixed" },
+        "weather": { "fog_start": 0.24, "fog_end": 0.84, "fog_color": "#6B7E94", "render_distance_type": "render" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0042,
+        "air_zero_height": 185.0,
+        "air_max_height": 62.0,
+        "air_scattering": [0.014, 0.019, 0.026],
+        "air_absorption": [0.0008, 0.0008, 0.0008],
+        "water_max_density": 0.11,
+        "water_scattering": [0.012, 0.028, 0.042],
+        "water_absorption": [0.19, 0.062, 0.042]
+      }
+    },
+    {
+      "biome_id": "minecraft:jagged_peaks",
+      "file_stem": "jagged_peaks",
+      "sky_color": "#6096EB",
+      "water_surface_color": "#266AA3",
+      "water_surface_transparency": 0.6,
+      "fog_id": "aurelia_cinematic:fog_overworld_high_altitude",
+      "water_profile": "overworld_cold",
+      "distance_fog": {
+        "air": { "fog_start": 0.78, "fog_end": 1.0, "fog_color": "#C2DAF5", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 36.0, "fog_color": "#1B4B73", "render_distance_type": "fixed" },
+        "weather": { "fog_start": 0.22, "fog_end": 0.78, "fog_color": "#90A4BA", "render_distance_type": "render" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0032,
+        "air_zero_height": 240.0,
+        "air_max_height": 110.0,
+        "air_scattering": [0.013, 0.018, 0.026],
+        "air_absorption": [0.0006, 0.0006, 0.0006],
+        "water_max_density": 0.14,
+        "water_scattering": [0.013, 0.025, 0.038],
+        "water_absorption": [0.17, 0.07, 0.05]
+      }
+    }
+  ]
+}

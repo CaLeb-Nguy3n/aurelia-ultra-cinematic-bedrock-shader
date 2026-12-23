@@ -1,0 +1,45 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_nether_crimson_forest"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.16,
+        "fog_end": 0.78,
+        "fog_color": "#52181D",
+        "render_distance_type": "render"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 3.5,
+        "fog_color": "#C44816",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.0096,
+          "zero_density_height": 128.0,
+          "max_density_height": 32.0
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.0214,
+            0.0065,
+            0.0073
+          ],
+          "absorption": [
+            0.0019,
+            0.0042,
+            0.0044
+          ]
+        }
+      }
+    }
+  }
+}

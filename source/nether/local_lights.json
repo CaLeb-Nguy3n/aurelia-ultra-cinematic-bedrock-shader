@@ -1,0 +1,15 @@
+{
+  "lights": {
+    "minecraft:lava": { "light_color": [242, 118, 42], "light_type": "static_light" },
+    "minecraft:flowing_lava": { "light_color": [242, 118, 42], "light_type": "static_light" },
+    "minecraft:magma": { "light_color": [218, 98, 38], "light_type": "static_light" },
+    "minecraft:fire": { "light_color": [255, 146, 58], "light_type": "static_light" },
+    "minecraft:soul_fire": { "light_color": [64, 212, 245], "light_type": "static_light" },
+    "minecraft:soul_torch": { "light_color": [72, 222, 250], "light_type": "static_light" },
+    "minecraft:soul_lantern": { "light_color": [76, 226, 252], "light_type": "static_light" },
+    "minecraft:soul_campfire": { "light_color": [68, 218, 248], "light_type": "static_light" },
+    "minecraft:shroomlight": { "light_color": [255, 182, 92], "light_type": "static_light" },
+    "minecraft:crying_obsidian": { "light_color": [156, 82, 240], "light_type": "static_light" },
+    "minecraft:respawn_anchor": { "light_color": [168, 96, 248], "light_type": "static_light" }
+  }
+}

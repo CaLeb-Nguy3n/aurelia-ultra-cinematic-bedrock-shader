@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_nether_warped_forest"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.2,
+        "fog_end": 0.84,
+        "fog_color": "#193E42",
+        "render_distance_type": "render"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 3.5,
+        "fog_color": "#C24A16",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0.0",
+  "settings": [
+    {
+      "key": "quality_profile",
+      "mechanism": "bedrock_subpack",
+      "support_tier": "official_vibrant_visuals",
+      "type": "enum",
+      "allowed_values": ["potato", "thermal_safe", "low", "balanced", "high", "ultra", "cinematic"],
+      "default": "balanced",
+      "gpu_cost": "scales_all_tiers",
+      "modifies": ["manifest.json subpacks", "shadows/global.json", "water/*.json", "atmospherics/*.json", "fogs/*.json", "color_grading/*.json", "textures/*"],
+      "description": "Selects the active quality subpack in Minecraft Resource Pack Settings (gear icon) or standalone build."
+    },
+    {
+      "key": "shadow_style",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "enum",
+      "allowed_values": ["blocky_shadows", "soft_shadows"],
+      "default": "soft_shadows",
+      "gpu_cost": "medium",
+      "modifies": ["shadows/global.json -> minecraft:shadow_settings.shadow_style"],
+      "description": "Switches between pixel-snapped blocky shadows (Potato/Thermal/Low) and smooth soft shadows (Balanced+)."
+    },
+    {
+      "key": "shadow_texel_size",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "integer",
+      "min": 8,
+      "max": 64,
+      "default": 16,
+      "gpu_cost": "low_to_medium",
+      "modifies": ["shadows/global.json -> minecraft:shadow_settings.texel_size"],
+      "description": "Controls shadow texel snapping resolution relative to block texels."
+    },
+    {
+      "key": "water_wave_octaves",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "integer",
+      "min": 1,
+      "max": 6,
+      "default": 3,
+      "gpu_cost": "medium_to_high",
+      "modifies": ["water/*.json -> minecraft:water_settings.waves.octaves"],
+      "description": "Number of procedural water normal wave octaves in Overworld and End water profiles (disabled in Nether)."
+    },
+    {
+      "key": "water_caustics_enabled",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "boolean",
+      "default": true,
+      "gpu_cost": "medium",
+      "modifies": ["water/*.json -> minecraft:water_settings.caustics.enabled"],
+      "description": "Enables or disables animated underwater caustic projections (disabled on Potato, Thermal-Safe, Low, and Nether)."
+    },
+    {
+      "key": "water_transparency_scale",
+      "mechanism": "pack_json_override",
+      "support_tier": "vanilla_fallback_and_vibrant",
+      "type": "number",
+      "min": 0.5,
+      "max": 1.2,
+      "default": 1.0,
+      "gpu_cost": "negligible",
+      "modifies": ["biomes/*.client_biome.json -> minecraft:water_appearance.surface_opacity"],
+      "description": "Scales surface water opacity across Overworld, Nether, and End client biome files."
+    },
+    {
+      "key": "fog_density_scale",
+      "mechanism": "pack_json_override",
+      "support_tier": "vanilla_fallback_and_vibrant",
+      "type": "number",
+      "min": 0.4,
+      "max": 1.5,
+      "default": 1.0,
+      "gpu_cost": "low_to_medium",
+      "modifies": ["fogs/*.json -> volumetric.density & distance"],
+      "description": "Scales volumetric and distance atmospheric fog density across biomes."
+    },
+    {
+      "key": "atmosphere_intensity",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "number",
+      "min": 0.5,
+      "max": 1.5,
+      "default": 1.0,
+      "gpu_cost": "low",
+      "modifies": ["atmospherics/*.json -> rayleigh_strength, sun_mie_strength, moon_mie_strength"],
+      "description": "Scales atmospheric Rayleigh and Mie scattering intensity."
+    },
+    {
+      "key": "emissive_scale",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "number",
+      "min": 0.5,
+      "max": 1.35,
+      "default": 1.0,
+      "gpu_cost": "negligible",
+      "modifies": ["textures/blocks/*_mers.png (G channel)", "lighting/*.json -> emissive.desaturation"],
+      "description": "Scales MERS emissive channel intensity and emissive desaturation for torches, lanterns, lava-adjacent blocks, and End rods."
+    },
+    {
+      "key": "nether_fog_scale",
+      "mechanism": "pack_json_override",
+      "support_tier": "vanilla_fallback_and_vibrant",
+      "type": "number",
+      "min": 0.5,
+      "max": 1.4,
+      "default": 1.0,
+      "gpu_cost": "low",
+      "modifies": ["fogs/nether_*.json"],
+      "description": "Independently scales Nether biome fog density while preserving dark terrain readability."
+    },
+    {
+      "key": "end_atmosphere_scale",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "number",
+      "min": 0.5,
+      "max": 1.4,
+      "default": 1.0,
+      "gpu_cost": "low",
+      "modifies": ["atmospherics/end_atmosphere.json", "fogs/the_end.json"],
+      "description": "Scales The End cosmic horizon haze and void fog density."
+    },
+    {
+      "key": "exposure_gain",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "number",
+      "min": 0.8,
+      "max": 1.2,
+      "default": 1.0,
+      "gpu_cost": "negligible",
+      "modifies": ["color_grading/*.json -> midtones.gain"],
+      "description": "Applies safe midtone exposure scaling inside color grading."
+    },
+    {
+      "key": "tone_mapping_operator",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "enum",
+      "allowed_values": ["reinhard_luma", "hable", "aces"],
+      "default": "aces",
+      "gpu_cost": "negligible",
+      "modifies": ["color_grading/*.json -> tone_mapping.operator"],
+      "description": "Selects the Vibrant Visuals HDR tone mapping curve."
+    },
+    {
+      "key": "color_grading_strength",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "number",
+      "min": 0.0,
+      "max": 1.4,
+      "default": 1.0,
+      "gpu_cost": "negligible",
+      "modifies": ["color_grading/*.json -> contrast, saturation, shadows, highlights"],
+      "description": "Blends color grading adjustments from neutral (0.0) to full cinematic grading."
+    },
+    {
+      "key": "pbr_relief_scale",
+      "mechanism": "pack_json_override",
+      "support_tier": "official_vibrant_visuals",
+      "type": "number",
+      "min": 0.0,
+      "max": 1.25,
+      "default": 0.9,
+      "gpu_cost": "low_to_medium",
+      "modifies": ["textures/blocks/*_normal.png", "textures/blocks/*_heightmap.png", "textures/blocks/*.texture_set.json"],
+      "description": "Scales normal/heightmap surface relief intensity for ores, ice, oxidized copper, and stained glass (0.0 disables relief maps on Potato)."
+    },
+    {
+      "key": "thermal_safe_mode",
+      "mechanism": "bedrock_subpack",
+      "support_tier": "official_vibrant_visuals",
+      "type": "boolean",
+      "default": false,
+      "gpu_cost": "reduces_gpu_load",
+      "modifies": ["subpacks/thermal_safe/*", "shadows/global.json", "water/*.json"],
+      "description": "Available as the Thermal & Battery Saver subpack: caps wave octaves at 2, disables caustics, uses blocky shadows and 16px textures."
+    },
+    {
+      "key": "bloom_intensity",
+      "mechanism": "minecraft_video_settings",
+      "support_tier": "video_settings_paired",
+      "type": "documented_engine_control",
+      "default": "45% (Balanced)",
+      "gpu_cost": "medium",
+      "modifies": ["Minecraft Settings -> Video -> Vibrant Visuals Options -> Bloom"],
+      "description": "Controlled directly by Minecraft's built-in Vibrant Visuals slider; paired with pack emissive MERS intensities."
+    },
+    {
+      "key": "water_reflection_strength",
+      "mechanism": "minecraft_video_settings",
+      "support_tier": "video_settings_paired",
+      "type": "documented_engine_control",
+      "default": "Medium (Balanced)",
+      "gpu_cost": "high",
+      "modifies": ["Minecraft Settings -> Video -> Vibrant Visuals Options -> Reflections"],
+      "description": "Screen-space reflection quality is controlled by Minecraft's Reflections slider; water smoothness and waves come from pack water_settings."
+    },
+    {
+      "key": "cloud_quality",
+      "mechanism": "minecraft_video_settings",
+      "support_tier": "video_settings_paired",
+      "type": "documented_engine_control",
+      "default": "Medium (Balanced)",
+      "gpu_cost": "medium",
+      "modifies": ["Minecraft Settings -> Video -> Vibrant Visuals Options -> Clouds", "textures/environment/clouds.png"],
+      "description": "Cloud mesh/volumetric quality is controlled by Minecraft Video Settings; pack supplies tier-scaled lightweight cloud textures."
+    },
+    {
+      "key": "dynamic_resolution_upscaling",
+      "mechanism": "minecraft_video_settings",
+      "support_tier": "video_settings_paired",
+      "type": "documented_engine_control",
+      "default": "TAAU 85% (Balanced)",
+      "gpu_cost": "reduces_gpu_load",
+      "modifies": ["Minecraft Settings -> Video -> Vibrant Visuals Options -> Upscaling & Resolution"],
+      "description": "Controlled natively by Minecraft Bedrock's TAAU/Bilinear resolution slider; cannot be overridden by resource pack JSON."
+    },
+    {
+      "key": "depth_of_field",
+      "mechanism": "loader_only_reference",
+      "support_tier": "unsupported_unmodified_client",
+      "type": "reference_only",
+      "default": false,
+      "gpu_cost": "high",
+      "modifies": ["source/compatibility/loader_reference/cinematic_postprocess_ref.glsl (NOT packaged in vanilla .mcpack)"],
+      "description": "Requires a third-party RenderDragon shader loader and BGFX material compiler; not supported on unmodified Bedrock Android."
+    },
+    {
+      "key": "motion_blur",
+      "mechanism": "loader_only_reference",
+      "support_tier": "unsupported_unmodified_client",
+      "type": "reference_only",
+      "default": false,
+      "gpu_cost": "medium_to_high",
+      "modifies": ["source/compatibility/loader_reference/cinematic_postprocess_ref.glsl (NOT packaged in vanilla .mcpack)"],
+      "description": "Disabled by default; requires a third-party RenderDragon material loader; not supported on unmodified Bedrock Android."
+    },
+    {
+      "key": "vignette_and_sharpening",
+      "mechanism": "loader_only_reference",
+      "support_tier": "unsupported_unmodified_client",
+      "type": "reference_only",
+      "default": false,
+      "gpu_cost": "low",
+      "modifies": ["source/compatibility/loader_reference/cinematic_postprocess_ref.glsl (NOT packaged in vanilla .mcpack)"],
+      "description": "Custom post-process vignette and CAS sharpening require custom material binaries; not exposed in official Vibrant Visuals JSON."
+    },
+    {
+      "key": "aurora_borealis_shader",
+      "mechanism": "loader_only_reference",
+      "support_tier": "unsupported_unmodified_client",
+      "type": "reference_only",
+      "default": false,
+      "gpu_cost": "low_to_medium",
+      "modifies": ["source/compatibility/loader_reference/common_math.glsl (NOT packaged in vanilla .mcpack)"],
+      "description": "Procedural animated night aurora requires custom sky shader code; vanilla pack provides crisp night sky scattering and cool moonlight instead."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:atmosphere_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:overworld_atmosphere"
+    },
+    "horizon_blend_stops": {
+      "min": -0.04,
+      "start": 0.06,
+      "mie_start": 0.14,
+      "max": 0.72
+    },
+    "rayleigh_strength": 1.3924,
+    "sun_mie_strength": 1.239,
+    "moon_mie_strength": 0.649,
+    "sun_glare_shape": 1.35,
+    "sky_zenith_color": {
+      "0.0": "#1F5CC9",
+      "0.21": "#2C63B8",
+      "0.25": "#223468",
+      "0.32": "#0A1024",
+      "0.5": "#070B19",
+      "0.68": "#0A1024",
+      "0.75": "#263B70",
+      "0.79": "#2E67BD",
+      "1.0": "#1F5CC9"
+    },
+    "sky_horizon_color": {
+      "0.0": "#A7D3F7",
+      "0.21": "#F2B679",
+      "0.25": "#E87A45",
+      "0.32": "#1A2440",
+      "0.5": "#111A30",
+      "0.68": "#1A2440",
+      "0.75": "#EB844C",
+      "0.79": "#F5BC82",
+      "1.0": "#A7D3F7"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "target_game": "Minecraft: Bedrock Edition (Android)",
+  "minimum_engine_version": "1.21.120",
+  "works_on_unmodified_client": true,
+  "requires_third_party_loader": false,
+  "renderers": [
+    {
+      "id": "vibrant_visuals_android",
+      "name": "RenderDragon Vibrant Visuals (Official PBR / Deferred)",
+      "status": "supported_primary",
+      "unmodified_client": true,
+      "notes": "Full support for atmospherics, directional orbital/flash lighting, local block light colors, volumetric fog, water waves/caustics, shadow style/texel size, ACES/Hable/Reinhard color grading, and MERS PBR texture sets on compatible Android Vulkan/GLES 3.1+ GPUs."
+    },
+    {
+      "id": "renderdragon_standard_android",
+      "name": "RenderDragon Standard (Fancy / Simple Fallback)",
+      "status": "supported_fallback",
+      "unmodified_client": true,
+      "notes": "Automatically falls back without crashing to distance fog profiles (Overworld, 5 Nether biomes, The End), client biome sky/water tinting, and custom sun/moon/clouds/end_sky textures. PBR, volumetric fog, dynamic shadows, caustics, and color grading are inactive."
+    },
+    {
+      "id": "renderdragon_patched_loader",
+      "name": "Third-Party RenderDragon Loader (e.g. Patched APK / MaterialBinLoader)",
+      "status": "optional_experimental_reference_only",
+      "unmodified_client": false,
+      "notes": "This repository does not ship compiled .material.bin binaries or patched APKs. Reference GLSL math/post-process files are kept strictly under source/compatibility/loader_reference/ for contributors using external BGFX material toolchains."
+    },
+    {
+      "id": "legacy_hal_glsl",
+      "name": "Legacy Pre-RenderDragon OpenGL ES Shaders (< 1.18.30)",
+      "status": "unsupported",
+      "unmodified_client": false,
+      "notes": "Legacy GLSL shader packs are incompatible with modern RenderDragon Android builds."
+    },
+    {
+      "id": "minecraft_java_iris_optifine",
+      "name": "Minecraft: Java Edition (Iris / OptiFine)",
+      "status": "unsupported",
+      "unmodified_client": false,
+      "notes": "Bedrock Edition resource packs cannot run on Java Edition."
+    }
+  ],
+  "features": [
+    { "feature": "Overworld directional sun/moon lighting & time-of-day transitions", "support": "official_vibrant_visuals", "fallback": "Biome sky_color + sun/moon textures" },
+    { "feature": "Atmospheric Rayleigh/Mie sky scattering & sunrise/sunset layers", "support": "official_vibrant_visuals", "fallback": "Classic distance fog + sky_color" },
+    { "feature": "Soft / blocky shadow style & texel snapping", "support": "official_vibrant_visuals", "fallback": "Engine default lighting (no dynamic shadows)" },
+    { "feature": "Water waves, particle absorption, and underwater caustics", "support": "official_vibrant_visuals", "fallback": "Biome water_appearance color/opacity + water distance fog" },
+    { "feature": "Nether 5-biome atmosphere, distinct soul fire cyan, readable dark terrain", "support": "official_vibrant_visuals", "fallback": "All 5 Nether biome distance fogs & sky colors remain active" },
+    { "feature": "The End black-purple sky, End flash, portal/rod lights, void fog", "support": "official_vibrant_visuals", "fallback": "Custom end_sky.png + End distance fog remain active" },
+    { "feature": "MERS emissive blocks (torches, lanterns, glowstone, sea lantern, magma, end rod) & foliage subsurface", "support": "official_vibrant_visuals", "fallback": "Vanilla block textures preserved cleanly" },
+    { "feature": "Architectural PBR texture sets (normal/heightmap + MERS) for metal ores, ice, oxidized copper stages, and stained glass", "support": "official_vibrant_visuals", "fallback": "Vanilla block textures preserved cleanly; relief omitted on Potato tier" },
+    { "feature": "Filmic ACES / Hable / Reinhard tone mapping & shadow/midtone/highlight color grading", "support": "official_vibrant_visuals", "fallback": "Vanilla SDR pipeline" },
+    { "feature": "Bloom, SSR reflections, shadow map resolution, dynamic resolution (TAAU)", "support": "video_settings_paired", "fallback": "Controlled via Minecraft Video Settings" },
+    { "feature": "Ambient occlusion (SSAO) & contact darkening", "support": "video_settings_paired", "fallback": "Engine Vibrant Visuals AO + color grading shadow contrast" },
+    { "feature": "Depth of Field (Cinematic), Motion Blur, Vignette, Sharpening, Procedural Aurora", "support": "unsupported_unmodified_client", "fallback": "Reference GLSL only (source/compatibility/loader_reference/); omitted from vanilla .mcpack" }
+  ],
+  "android_gpu_tiers": [
+    {
+      "tier": "Low-end Android",
+      "example_gpus": ["Adreno 610 / 618 / 619", "Mali-G57 MC2", "Mali-G68 MC4", "PowerVR IMG BXM"],
+      "recommended_profile": "potato (or thermal_safe / Standard fallback)",
+      "status": "provisional_analytical_estimate",
+      "expected_visual_quality": "Clean biome fogs, custom sky textures, readable caves/Nether/End; caustics and volumetric fog disabled on Potato.",
+      "expected_performance_behavior": "Targets stable playability with reduced TAAU scale (66%-75%); devices without Vibrant Visuals support use Standard RenderDragon fallback.",
+      "main_expensive_features": ["Volumetric fog", "Water caustics", "Soft shadows", "Screen-space reflections"],
+      "thermal_and_battery_guidance": "Use Potato or Thermal & Battery Saver, cap render distance to 6-8 chunks, and disable Bloom in Video Settings."
+    },
+    {
+      "tier": "Mid-range Android",
+      "example_gpus": ["Adreno 642L / 710 / 720", "Mali-G610 MC6", "Mali-G615 MC6", "Xclipse 530"],
+      "recommended_profile": "balanced (or low / thermal_safe for 60+ minute sessions)",
+      "status": "provisional_analytical_estimate",
+      "expected_visual_quality": "ACES filmic tone mapping, 3-octave water waves, underwater caustics, soft shadows, and full biome atmosphere.",
+      "expected_performance_behavior": "Balanced default targets steady gameplay at 8-12 chunks with TAAU 85%; drop to Low or Thermal & Battery Saver if device skin temperature rises.",
+      "main_expensive_features": ["Reflections above Medium", "Shadows above Medium", "Native 100% render scale"],
+      "thermal_and_battery_guidance": "Prefer Thermal & Battery Saver when charging or playing outdoors in warm ambient temperatures."
+    },
+    {
+      "tier": "Upper-mid-range Android",
+      "example_gpus": ["Adreno 730 / 735 / 740", "Immortalis-G715", "Mali-G715 MC11", "Xclipse 920"],
+      "recommended_profile": "high (balanced for marathon survival)",
+      "status": "provisional_analytical_estimate",
+      "expected_visual_quality": "4-octave ocean waves, strong foliage subsurface scattering, rich golden-hour Rayleigh/Mie scattering, and crisp 24-texel soft shadows.",
+      "expected_performance_behavior": "Handles High at 10-14 chunks with TAAU 90%; sustained thermal load may trigger SoC throttling after 20-35 minutes without cooling.",
+      "main_expensive_features": ["Ultra shadows", "Ultra volumetric fog", "100% native resolution"],
+      "thermal_and_battery_guidance": "Step down to Balanced if frame pacing degrades after thermal soak."
+    },
+    {
+      "tier": "Flagship Android",
+      "example_gpus": ["Adreno 750 / 830", "Immortalis-G720 MC12", "Immortalis-G925", "Xclipse 940 / 950"],
+      "recommended_profile": "ultra (cinematic for screenshots and short clips)",
+      "status": "provisional_analytical_estimate",
+      "expected_visual_quality": "Maximum Vibrant Visuals pack fidelity: 5-6 octave waves, 64px procedural maps, maximum atmosphere/color-grading depth.",
+      "expected_performance_behavior": "Capable of Ultra for gameplay and Cinematic for showcase shots; Cinematic is intentionally tuned for visuals over thermal endurance.",
+      "main_expensive_features": ["6-octave waves + caustics", "Ultra reflections + Ultra shadows at native resolution"],
+      "thermal_and_battery_guidance": "Do not run Cinematic for multi-hour survival sessions; switch to High or Balanced for battery life."
+    }
+  ]
+}

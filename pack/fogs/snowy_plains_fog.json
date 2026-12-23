@@ -1,0 +1,67 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_overworld_snow"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.64,
+        "fog_end": 1.0,
+        "fog_color": "#C4D9F0",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 32.0,
+        "fog_color": "#194366",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 0.18,
+        "fog_end": 0.72,
+        "fog_color": "#A4B8CE",
+        "render_distance_type": "render"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.0058,
+          "zero_density_height": 170.0,
+          "max_density_height": 64.0
+        },
+        "water": {
+          "max_density": 0.16,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.016,
+            0.021,
+            0.028
+          ],
+          "absorption": [
+            0.001,
+            0.001,
+            0.0005
+          ]
+        },
+        "water": {
+          "scattering": [
+            0.012,
+            0.022,
+            0.036
+          ],
+          "absorption": [
+            0.18,
+            0.078,
+            0.054
+          ]
+        }
+      }
+    }
+  }
+}

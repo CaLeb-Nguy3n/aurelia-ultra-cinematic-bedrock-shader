@@ -1,0 +1,13 @@
+{
+  "lights": {
+    "minecraft:torch": { "light_color": [255, 178, 96], "light_type": "static_light" },
+    "minecraft:lantern": { "light_color": [255, 188, 108], "light_type": "static_light" },
+    "minecraft:glowstone": { "light_color": [255, 206, 132], "light_type": "static_light" },
+    "minecraft:sea_lantern": { "light_color": [158, 232, 245], "light_type": "static_light" },
+    "minecraft:campfire": { "light_color": [255, 152, 74], "light_type": "static_light" },
+    "minecraft:redstone_lamp": { "light_color": [255, 184, 110], "light_type": "static_light" },
+    "minecraft:ochre_froglight": { "light_color": [255, 224, 158], "light_type": "static_light" },
+    "minecraft:verdant_froglight": { "light_color": [168, 242, 188], "light_type": "static_light" },
+    "minecraft:pearlescent_froglight": { "light_color": [232, 182, 245], "light_type": "static_light" }
+  }
+}

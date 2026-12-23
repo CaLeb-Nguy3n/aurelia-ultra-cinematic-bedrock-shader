@@ -1,0 +1,45 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_nether_warped_forest"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.2,
+        "fog_end": 0.84,
+        "fog_color": "#193E42",
+        "render_distance_type": "render"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 3.5,
+        "fog_color": "#C24A16",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.007,
+          "zero_density_height": 128.0,
+          "max_density_height": 32.0
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.006,
+            0.0146,
+            0.0159
+          ],
+          "absorption": [
+            0.0036,
+            0.0017,
+            0.0019
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_overworld_default"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.72,
+        "fog_end": 1.0,
+        "fog_color": "#B8D6F0",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 38.0,
+        "fog_color": "#1E5E8A",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 0.25,
+        "fog_end": 0.85,
+        "fog_color": "#738394",
+        "render_distance_type": "render"
+      }
+    }
+  }
+}

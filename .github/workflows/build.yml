@@ -1,0 +1,96 @@
+name: Build Artifacts
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: "Quality profile to build ('all' builds every profile plus combined pack)"
+        type: choice
+        default: "all"
+        options:
+          - all
+          - potato
+          - thermal_safe
+          - low
+          - balanced
+          - high
+          - ultra
+          - cinematic
+      strict_validation:
+        description: "Treat validation warnings as errors"
+        type: boolean
+        default: true
+      release_mode:
+        description: "Require all profiles and full checksum verification"
+        type: boolean
+        default: false
+      generate_preview_assets:
+        description: "Generate dimension color palette preview PNGs"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Build pack and package .mcpack / .zip archives
+        env:
+          INPUT_PROFILE: ${{ inputs.profile || 'all' }}
+          RELEASE_MODE: ${{ inputs.release_mode == true && 'true' || 'false' }}
+          GEN_PREVIEWS: ${{ inputs.generate_preview_assets != false && 'true' || 'false' }}
+          BUILD_SHA: ${{ github.sha }}
+        run: |
+          SHORT_SHA="${BUILD_SHA:0:8}"
+          PREVIEW_FLAG=""
+          if [ "$GEN_PREVIEWS" = "true" ]; then
+            PREVIEW_FLAG="--generate-previews"
+          fi
+
+          if [ "$RELEASE_MODE" = "true" ] || [ "$INPUT_PROFILE" = "all" ]; then
+            python3 tools/build_pack.py --all-profiles $PREVIEW_FLAG
+            python3 tools/package_mcpack.py --all-profiles --build-id "$SHORT_SHA"
+          else
+            python3 tools/build_pack.py --profile "$INPUT_PROFILE" $PREVIEW_FLAG
+            python3 tools/package_mcpack.py --profile "$INPUT_PROFILE" --build-id "$SHORT_SHA"
+          fi
+
+      - name: Generate compatibility, performance, and benchmark calibration reports
+        run: |
+          python3 tools/performance_report.py --output-dir dist/reports
+          python3 tools/calibrate_benchmarks.py --logs-dir benchmarks/device_logs --output-dir dist/reports
+
+      - name: Run unit tests and archive validation
+        env:
+          STRICT_VALIDATION: ${{ inputs.strict_validation != false && 'true' || 'false' }}
+        run: |
+          python3 -m unittest discover -s tests -v
+          if [ "$STRICT_VALIDATION" = "true" ]; then
+            python3 tools/validate_pack.py --strict --check-archives
+          else
+            python3 tools/validate_pack.py --check-archives
+          fi
+
+      - name: Verify SHA-256 checksums
+        run: |
+          (cd dist && sha256sum -c SHA256SUMS.txt)
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: aurelia-bedrock-shader-artifacts
+          path: dist/
+          retention-days: 30
+          if-no-files-found: error

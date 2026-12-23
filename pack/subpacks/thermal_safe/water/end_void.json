@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:water_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:water_end_void"
+    },
+    "particle_concentrations": {
+      "chlorophyll": 0.1,
+      "cdom": 0.65,
+      "suspended_sediment": 0.3
+    },
+    "waves": {
+      "enabled": true,
+      "octaves": 2,
+      "speed": 0.42,
+      "frequency_scaling": 1.05,
+      "speed_scaling": 1.15,
+      "sampleWidth": 0.14,
+      "shape": 1.5,
+      "pull": 0.03,
+      "mix": 0.38
+    },
+    "caustics": {
+      "enabled": false,
+      "frame_length": 0.07,
+      "power": 0.0,
+      "scale": 1.15,
+      "texture": "textures/environment/water_caustics"
+    },
+    "biome_water_color_contribution": 0.75
+  }
+}

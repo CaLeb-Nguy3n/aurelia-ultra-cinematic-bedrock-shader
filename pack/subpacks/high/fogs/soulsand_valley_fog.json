@@ -1,0 +1,45 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_nether_soulsand_valley"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.18,
+        "fog_end": 0.82,
+        "fog_color": "#273C4A",
+        "render_distance_type": "render"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 3.5,
+        "fog_color": "#C24A16",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.0137,
+          "zero_density_height": 128.0,
+          "max_density_height": 32.0
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.0143,
+            0.0226,
+            0.0285
+          ],
+          "absorption": [
+            0.0059,
+            0.0038,
+            0.003
+          ]
+        }
+      }
+    }
+  }
+}

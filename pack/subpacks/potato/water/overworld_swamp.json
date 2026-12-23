@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:water_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:water_overworld_swamp"
+    },
+    "particle_concentrations": {
+      "chlorophyll": 1.65,
+      "cdom": 1.25,
+      "suspended_sediment": 1.85
+    },
+    "waves": {
+      "enabled": false,
+      "octaves": 1,
+      "speed": 0.45,
+      "frequency_scaling": 1.04,
+      "speed_scaling": 1.12,
+      "sampleWidth": 0.15,
+      "shape": 1.35,
+      "pull": 0.02,
+      "mix": 0.32
+    },
+    "caustics": {
+      "enabled": false,
+      "frame_length": 0.075,
+      "power": 0.0,
+      "scale": 1.2,
+      "texture": "textures/environment/water_caustics"
+    },
+    "biome_water_color_contribution": 0.8
+  }
+}

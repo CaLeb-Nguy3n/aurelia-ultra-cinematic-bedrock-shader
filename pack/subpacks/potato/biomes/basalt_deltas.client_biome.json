@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:client_biome": {
+    "description": {
+      "identifier": "minecraft:basalt_deltas"
+    },
+    "components": {
+      "minecraft:sky_color": {
+        "sky_color": "#2A282D"
+      },
+      "minecraft:fog_appearance": {
+        "fog_identifier": "aurelia_cinematic:fog_nether_basalt_deltas"
+      },
+      "minecraft:water_appearance": {
+        "surface_color": "#4A4752",
+        "surface_opacity": 0.8229
+      },
+      "minecraft:atmosphere_identifier": {
+        "atmosphere_identifier": "aurelia_cinematic:nether_atmosphere"
+      },
+      "minecraft:lighting_identifier": {
+        "lighting_identifier": "aurelia_cinematic:nether_lighting"
+      },
+      "minecraft:color_grading_identifier": {
+        "color_grading_identifier": "aurelia_cinematic:nether_color_grading"
+      },
+      "minecraft:water_identifier": {
+        "water_identifier": "aurelia_cinematic:water_nether_minimal"
+      }
+    }
+  }
+}

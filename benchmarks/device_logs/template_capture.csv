@@ -1,0 +1,9 @@
+device_model,gpu_family,gpu_model,soc,android_version,minecraft_version,pack_version,profile_id,dimension,run_order_group,iteration,ambient_temp_c,temp_start_c,temp_end_c,battery_drain_pct,brightness_pct,power_mode,avg_fps,frame_time_p50_ms,frame_time_p95_ms,frame_time_p99_ms,gpu_time_ms,thermal_throttled,run_status,measurement_status
+TBD_Adreno_Device,Adreno,Adreno 730,Snapdragon 8 Gen 2,14,1.21.120,1.1.0,balanced,overworld,forward,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture
+TBD_Adreno_Device,Adreno,Adreno 730,Snapdragon 8 Gen 2,14,1.21.120,1.1.0,balanced,nether,reversed,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture
+TBD_Mali_Device,Mali,Mali-G615 MC6,Dimensity 8300,14,1.21.120,1.1.0,low,overworld,forward,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture
+TBD_Mali_Device,Mali,Mali-G615 MC6,Dimensity 8300,14,1.21.120,1.1.0,low,nether,reversed,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture
+TBD_Immortalis_Device,Immortalis,Immortalis-G720 MC12,Dimensity 9300,14,1.21.120,1.1.0,high,overworld,forward,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture
+TBD_Immortalis_Device,Immortalis,Immortalis-G720 MC12,Dimensity 9300,14,1.21.120,1.1.0,high,end,reversed,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture
+TBD_Xclipse_Device,Xclipse,Xclipse 940,Exynos 2400,14,1.21.120,1.1.0,balanced,overworld,forward,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture
+TBD_Xclipse_Device,Xclipse,Xclipse 940,Exynos 2400,14,1.21.120,1.1.0,balanced,nether,reversed,1,24.0,,,,,50,normal,,,,,,pending,template_awaiting_device_capture

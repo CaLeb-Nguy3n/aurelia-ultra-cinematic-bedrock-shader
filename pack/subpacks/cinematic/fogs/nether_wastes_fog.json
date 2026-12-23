@@ -1,0 +1,45 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_nether_wastes"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.18,
+        "fog_end": 0.82,
+        "fog_color": "#451B14",
+        "render_distance_type": "render"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 3.5,
+        "fog_color": "#C24A16",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.0162,
+          "zero_density_height": 128.0,
+          "max_density_height": 32.0
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.0354,
+            0.0147,
+            0.0103
+          ],
+          "absorption": [
+            0.0044,
+            0.0074,
+            0.0089
+          ]
+        }
+      }
+    }
+  }
+}

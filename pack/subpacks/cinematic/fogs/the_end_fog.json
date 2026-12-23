@@ -1,0 +1,45 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_the_end"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.36,
+        "fog_end": 0.96,
+        "fog_color": "#1E1133",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 26.0,
+        "fog_color": "#281A45",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.0086,
+          "zero_density_height": 140.0,
+          "max_density_height": 20.0
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.0219,
+            0.0125,
+            0.0375
+          ],
+          "absorption": [
+            0.0063,
+            0.0078,
+            0.0031
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.80",
+  "presets": {
+    "potato": {
+      "shadow_style": "blocky_shadows",
+      "texel_size": 8
+    },
+    "thermal_safe": {
+      "shadow_style": "blocky_shadows",
+      "texel_size": 12
+    },
+    "low": {
+      "shadow_style": "blocky_shadows",
+      "texel_size": 16
+    },
+    "balanced": {
+      "shadow_style": "soft_shadows",
+      "texel_size": 16
+    },
+    "high": {
+      "shadow_style": "soft_shadows",
+      "texel_size": 24
+    },
+    "ultra": {
+      "shadow_style": "soft_shadows",
+      "texel_size": 32
+    },
+    "cinematic": {
+      "shadow_style": "soft_shadows",
+      "texel_size": 64
+    }
+  }
+}

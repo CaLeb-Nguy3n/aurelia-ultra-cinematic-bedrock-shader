@@ -1,0 +1,76 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Aurelia Ultra Cinematic Bedrock Shader",
+    "description": "Android-optimized Vibrant Visuals (PBR/Deferred) cinematic visual pack for Overworld, Nether, and The End with architectural PBR texture sets and vanilla RenderDragon fallback. Default profile: Balanced. Use Resource Pack Settings (gear icon) to choose quality tier.",
+    "uuid": "a6d42f81-9c13-4b57-8e20-3f7a19c5d408",
+    "version": [
+      1,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      120
+    ]
+  },
+  "modules": [
+    {
+      "description": "Vibrant Visuals PBR and RenderDragon fallback visual resources",
+      "type": "resources",
+      "uuid": "d8b15e24-7a69-4c31-9f48-2e0c6b83a719",
+      "version": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ],
+  "metadata": {
+    "authors": [
+      "Aurelia Visual Engineering"
+    ],
+    "license": "MIT"
+  },
+  "subpacks": [
+    {
+      "folder_name": "potato",
+      "name": "Potato (Minimum Mobile GPU)",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "thermal_safe",
+      "name": "Thermal & Battery Saver",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "low",
+      "name": "Low (Lightweight Mobile)",
+      "memory_tier": 2
+    },
+    {
+      "folder_name": "balanced",
+      "name": "Balanced (Default Recommended)",
+      "memory_tier": 3
+    },
+    {
+      "folder_name": "high",
+      "name": "High (Upper-Mid Mobile)",
+      "memory_tier": 4
+    },
+    {
+      "folder_name": "ultra",
+      "name": "Ultra (Flagship Mobile)",
+      "memory_tier": 5
+    },
+    {
+      "folder_name": "cinematic",
+      "name": "Cinematic (Screenshots & Showcase)",
+      "memory_tier": 6
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_nether_basalt_deltas"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.14,
+        "fog_end": 0.72,
+        "fog_color": "#45424A",
+        "render_distance_type": "render"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 3.5,
+        "fog_color": "#BF4A18",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

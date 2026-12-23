@@ -1,0 +1,105 @@
+{
+  "dimension": "nether",
+  "biomes": [
+    {
+      "biome_id": "minecraft:hell",
+      "file_stem": "nether_wastes",
+      "sky_color": "#2E120E",
+      "water_surface_color": "#6E3A2A",
+      "water_surface_transparency": 0.35,
+      "fog_id": "aurelia_cinematic:fog_nether_wastes",
+      "water_profile": "nether_minimal",
+      "distance_fog": {
+        "air": { "fog_start": 0.18, "fog_end": 0.82, "fog_color": "#451B14", "render_distance_type": "render" },
+        "lava": { "fog_start": 0.0, "fog_end": 3.5, "fog_color": "#C24A16", "render_distance_type": "fixed" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.011,
+        "air_zero_height": 128.0,
+        "air_max_height": 32.0,
+        "air_scattering": [0.024, 0.01, 0.007],
+        "air_absorption": [0.003, 0.005, 0.006]
+      }
+    },
+    {
+      "biome_id": "minecraft:crimson_forest",
+      "file_stem": "crimson_forest",
+      "sky_color": "#381014",
+      "water_surface_color": "#732C2C",
+      "water_surface_transparency": 0.35,
+      "fog_id": "aurelia_cinematic:fog_nether_crimson_forest",
+      "water_profile": "nether_minimal",
+      "distance_fog": {
+        "air": { "fog_start": 0.16, "fog_end": 0.78, "fog_color": "#52181D", "render_distance_type": "render" },
+        "lava": { "fog_start": 0.0, "fog_end": 3.5, "fog_color": "#C44816", "render_distance_type": "fixed" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0125,
+        "air_zero_height": 128.0,
+        "air_max_height": 32.0,
+        "air_scattering": [0.028, 0.0085, 0.0095],
+        "air_absorption": [0.0025, 0.0055, 0.0058]
+      }
+    },
+    {
+      "biome_id": "minecraft:warped_forest",
+      "file_stem": "warped_forest",
+      "sky_color": "#10282C",
+      "water_surface_color": "#26686E",
+      "water_surface_transparency": 0.4,
+      "fog_id": "aurelia_cinematic:fog_nether_warped_forest",
+      "water_profile": "nether_minimal",
+      "distance_fog": {
+        "air": { "fog_start": 0.2, "fog_end": 0.84, "fog_color": "#193E42", "render_distance_type": "render" },
+        "lava": { "fog_start": 0.0, "fog_end": 3.5, "fog_color": "#C24A16", "render_distance_type": "fixed" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0105,
+        "air_zero_height": 128.0,
+        "air_max_height": 32.0,
+        "air_scattering": [0.009, 0.022, 0.024],
+        "air_absorption": [0.0055, 0.0025, 0.0028]
+      }
+    },
+    {
+      "biome_id": "minecraft:basalt_deltas",
+      "file_stem": "basalt_deltas",
+      "sky_color": "#2A282D",
+      "water_surface_color": "#4A4752",
+      "water_surface_transparency": 0.35,
+      "fog_id": "aurelia_cinematic:fog_nether_basalt_deltas",
+      "water_profile": "nether_minimal",
+      "distance_fog": {
+        "air": { "fog_start": 0.14, "fog_end": 0.72, "fog_color": "#45424A", "render_distance_type": "render" },
+        "lava": { "fog_start": 0.0, "fog_end": 3.5, "fog_color": "#BF4A18", "render_distance_type": "fixed" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.014,
+        "air_zero_height": 128.0,
+        "air_max_height": 32.0,
+        "air_scattering": [0.017, 0.0165, 0.0185],
+        "air_absorption": [0.004, 0.004, 0.0038]
+      }
+    },
+    {
+      "biome_id": "minecraft:soulsand_valley",
+      "file_stem": "soulsand_valley",
+      "sky_color": "#1A2832",
+      "water_surface_color": "#34576B",
+      "water_surface_transparency": 0.4,
+      "fog_id": "aurelia_cinematic:fog_nether_soulsand_valley",
+      "water_profile": "nether_minimal",
+      "distance_fog": {
+        "air": { "fog_start": 0.18, "fog_end": 0.82, "fog_color": "#273C4A", "render_distance_type": "render" },
+        "lava": { "fog_start": 0.0, "fog_end": 3.5, "fog_color": "#C24A16", "render_distance_type": "fixed" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0115,
+        "air_zero_height": 128.0,
+        "air_max_height": 32.0,
+        "air_scattering": [0.012, 0.019, 0.024],
+        "air_absorption": [0.005, 0.0032, 0.0025]
+      }
+    }
+  ]
+}

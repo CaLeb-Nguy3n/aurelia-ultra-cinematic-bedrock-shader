@@ -1,0 +1,73 @@
+{
+  "format_version": "1.21.0",
+  "pbr_fallback": {
+    "blocks": {
+      "global_metalness_emissive_roughness_subsurface": "#0000D800"
+    },
+    "actors": {
+      "global_metalness_emissive_roughness_subsurface": "#0000CC10"
+    },
+    "particles": {
+      "global_metalness_emissive_roughness_subsurface": "#0000E600"
+    },
+    "items": {
+      "global_metalness_emissive_roughness_subsurface": "#0000C800"
+    }
+  },
+  "material_texture_sets": [
+    { "name": "torch_on", "category": "emissive", "color_texture": "torch_on", "metalness": 0, "emissive": 220, "roughness": 210, "subsurface": 0 },
+    { "name": "soul_torch", "category": "emissive", "color_texture": "soul_torch", "metalness": 0, "emissive": 210, "roughness": 205, "subsurface": 0 },
+    { "name": "lantern", "category": "emissive", "color_texture": "lantern", "metalness": 110, "emissive": 225, "roughness": 120, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "bevel_frame", "relief_strength": 0.45 },
+    { "name": "soul_lantern", "category": "emissive", "color_texture": "soul_lantern", "metalness": 110, "emissive": 215, "roughness": 120, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "bevel_frame", "relief_strength": 0.45 },
+    { "name": "glowstone", "category": "emissive", "color_texture": "glowstone", "metalness": 0, "emissive": 205, "roughness": 165, "subsurface": 20, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.55 },
+    { "name": "sea_lantern", "category": "emissive", "color_texture": "sea_lantern", "metalness": 15, "emissive": 215, "roughness": 110, "subsurface": 35, "relief_mode": "normal", "relief_pattern": "bevel_frame", "relief_strength": 0.4 },
+    { "name": "magma", "category": "emissive", "color_texture": "magma", "metalness": 0, "emissive": 175, "roughness": 220, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.65 },
+    { "name": "shroomlight", "category": "emissive", "color_texture": "shroomlight", "metalness": 0, "emissive": 195, "roughness": 190, "subsurface": 30 },
+    { "name": "end_rod", "category": "emissive", "color_texture": "end_rod", "metalness": 20, "emissive": 230, "roughness": 95, "subsurface": 25 },
+    { "name": "chorus_flower", "category": "emissive", "color_texture": "chorus_flower", "metalness": 0, "emissive": 135, "roughness": 185, "subsurface": 45 },
+
+    { "name": "leaves_oak", "category": "foliage", "color_texture": "leaves_oak", "metalness": 0, "emissive": 0, "roughness": 195, "subsurface": 150 },
+    { "name": "leaves_spruce", "category": "foliage", "color_texture": "leaves_spruce", "metalness": 0, "emissive": 0, "roughness": 205, "subsurface": 120 },
+    { "name": "leaves_jungle", "category": "foliage", "color_texture": "leaves_jungle", "metalness": 0, "emissive": 0, "roughness": 175, "subsurface": 165 },
+
+    { "name": "iron_ore", "category": "metal_ore", "color_texture": "iron_ore", "metalness": 145, "emissive": 0, "roughness": 135, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.7 },
+    { "name": "gold_ore", "category": "metal_ore", "color_texture": "gold_ore", "metalness": 175, "emissive": 0, "roughness": 115, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.72 },
+    { "name": "copper_ore", "category": "metal_ore", "color_texture": "copper_ore", "metalness": 155, "emissive": 0, "roughness": 128, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.68 },
+    { "name": "diamond_ore", "category": "metal_ore", "color_texture": "diamond_ore", "metalness": 65, "emissive": 36, "roughness": 78, "subsurface": 25, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.76 },
+    { "name": "emerald_ore", "category": "metal_ore", "color_texture": "emerald_ore", "metalness": 55, "emissive": 32, "roughness": 82, "subsurface": 30, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.75 },
+    { "name": "redstone_ore", "category": "metal_ore", "color_texture": "redstone_ore", "metalness": 40, "emissive": 68, "roughness": 145, "subsurface": 10, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.7 },
+    { "name": "deepslate/deepslate_iron_ore", "category": "metal_ore", "color_texture": "deepslate_iron_ore", "metalness": 150, "emissive": 0, "roughness": 130, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.75 },
+    { "name": "deepslate/deepslate_gold_ore", "category": "metal_ore", "color_texture": "deepslate_gold_ore", "metalness": 180, "emissive": 0, "roughness": 110, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.78 },
+    { "name": "deepslate/deepslate_copper_ore", "category": "metal_ore", "color_texture": "deepslate_copper_ore", "metalness": 160, "emissive": 0, "roughness": 124, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.74 },
+    { "name": "deepslate/deepslate_diamond_ore", "category": "metal_ore", "color_texture": "deepslate_diamond_ore", "metalness": 70, "emissive": 42, "roughness": 74, "subsurface": 28, "relief_mode": "heightmap", "relief_pattern": "ore_vein", "relief_strength": 0.8 },
+    { "name": "iron_block", "category": "metal_block", "color_texture": "iron_block", "metalness": 235, "emissive": 0, "roughness": 62, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "bevel_frame", "relief_strength": 0.55 },
+    { "name": "gold_block", "category": "metal_block", "color_texture": "gold_block", "metalness": 245, "emissive": 0, "roughness": 52, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "bevel_frame", "relief_strength": 0.55 },
+
+    { "name": "ice", "category": "ice", "color_texture": "ice", "metalness": 0, "emissive": 0, "roughness": 28, "subsurface": 135, "relief_mode": "normal", "relief_pattern": "ice_crystal", "relief_strength": 0.42 },
+    { "name": "ice_packed", "category": "ice", "color_texture": "ice_packed", "metalness": 0, "emissive": 0, "roughness": 48, "subsurface": 115, "relief_mode": "normal", "relief_pattern": "ice_crystal", "relief_strength": 0.55 },
+    { "name": "blue_ice", "category": "ice", "color_texture": "blue_ice", "metalness": 0, "emissive": 18, "roughness": 22, "subsurface": 150, "relief_mode": "normal", "relief_pattern": "ice_crystal", "relief_strength": 0.5 },
+
+    { "name": "copper_block", "category": "copper", "color_texture": "copper_block", "metalness": 235, "emissive": 0, "roughness": 65, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "patina", "relief_strength": 0.35 },
+    { "name": "exposed_copper", "category": "copper", "color_texture": "exposed_copper", "metalness": 165, "emissive": 0, "roughness": 115, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "patina", "relief_strength": 0.5 },
+    { "name": "weathered_copper", "category": "copper", "color_texture": "weathered_copper", "metalness": 85, "emissive": 0, "roughness": 165, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "patina", "relief_strength": 0.62 },
+    { "name": "oxidized_copper", "category": "copper", "color_texture": "oxidized_copper", "metalness": 25, "emissive": 0, "roughness": 215, "subsurface": 0, "relief_mode": "heightmap", "relief_pattern": "patina", "relief_strength": 0.72 },
+    { "name": "cut_copper", "category": "copper", "color_texture": "cut_copper", "metalness": 230, "emissive": 0, "roughness": 68, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "cut_tile", "relief_strength": 0.65 },
+    { "name": "exposed_cut_copper", "category": "copper", "color_texture": "exposed_cut_copper", "metalness": 160, "emissive": 0, "roughness": 118, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "cut_tile", "relief_strength": 0.65 },
+    { "name": "weathered_cut_copper", "category": "copper", "color_texture": "weathered_cut_copper", "metalness": 80, "emissive": 0, "roughness": 168, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "cut_tile", "relief_strength": 0.65 },
+    { "name": "oxidized_cut_copper", "category": "copper", "color_texture": "oxidized_cut_copper", "metalness": 22, "emissive": 0, "roughness": 212, "subsurface": 0, "relief_mode": "normal", "relief_pattern": "cut_tile", "relief_strength": 0.65 },
+
+    { "name": "glass", "category": "stained_glass", "color_texture": "glass", "metalness": 0, "emissive": 0, "roughness": 16, "subsurface": 32, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.35 },
+    { "name": "tinted_glass", "category": "stained_glass", "color_texture": "tinted_glass", "metalness": 10, "emissive": 0, "roughness": 20, "subsurface": 20, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.38 },
+    { "name": "glass_white", "category": "stained_glass", "color_texture": "glass_white", "metalness": 0, "emissive": 0, "roughness": 22, "subsurface": 48, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_light_blue", "category": "stained_glass", "color_texture": "glass_light_blue", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 54, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_cyan", "category": "stained_glass", "color_texture": "glass_cyan", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 52, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_blue", "category": "stained_glass", "color_texture": "glass_blue", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 48, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_purple", "category": "stained_glass", "color_texture": "glass_purple", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 52, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_magenta", "category": "stained_glass", "color_texture": "glass_magenta", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 54, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_orange", "category": "stained_glass", "color_texture": "glass_orange", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 56, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_yellow", "category": "stained_glass", "color_texture": "glass_yellow", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 58, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_red", "category": "stained_glass", "color_texture": "glass_red", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 50, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_green", "category": "stained_glass", "color_texture": "glass_green", "metalness": 0, "emissive": 0, "roughness": 18, "subsurface": 50, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 },
+    { "name": "glass_black", "category": "stained_glass", "color_texture": "glass_black", "metalness": 8, "emissive": 0, "roughness": 16, "subsurface": 18, "relief_mode": "normal", "relief_pattern": "glass_bevel", "relief_strength": 0.36 }
+  ]
+}

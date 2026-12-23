@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:client_biome": {
+    "description": {
+      "identifier": "minecraft:the_end"
+    },
+    "components": {
+      "minecraft:sky_color": {
+        "sky_color": "#0B0617"
+      },
+      "minecraft:fog_appearance": {
+        "fog_identifier": "aurelia_cinematic:fog_the_end"
+      },
+      "minecraft:water_appearance": {
+        "surface_color": "#3D2B66",
+        "surface_opacity": 0.7149
+      },
+      "minecraft:atmosphere_identifier": {
+        "atmosphere_identifier": "aurelia_cinematic:end_atmosphere"
+      },
+      "minecraft:lighting_identifier": {
+        "lighting_identifier": "aurelia_cinematic:end_lighting"
+      },
+      "minecraft:color_grading_identifier": {
+        "color_grading_identifier": "aurelia_cinematic:end_color_grading"
+      },
+      "minecraft:water_identifier": {
+        "water_identifier": "aurelia_cinematic:water_end_void"
+      }
+    }
+  }
+}

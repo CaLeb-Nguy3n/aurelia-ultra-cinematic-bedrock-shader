@@ -1,0 +1,10 @@
+{
+  "lights": {
+    "minecraft:end_rod": { "light_color": [236, 224, 255], "light_type": "static_light" },
+    "minecraft:end_portal": { "light_color": [126, 226, 214], "light_type": "static_light" },
+    "minecraft:end_gateway": { "light_color": [178, 120, 255], "light_type": "static_light" },
+    "minecraft:beacon": { "light_color": [196, 245, 255], "light_type": "static_light" },
+    "minecraft:chorus_flower": { "light_color": [182, 134, 232], "light_type": "static_light" },
+    "minecraft:ender_chest": { "light_color": [110, 214, 206], "light_type": "static_light" }
+  }
+}

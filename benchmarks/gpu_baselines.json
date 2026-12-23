@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "target_frame_budgets": {
+    "sustained_30fps_p95_ms": 33.33,
+    "sustained_60fps_p95_ms": 16.67,
+    "thermal_delta_warn_c": 6.5,
+    "thermal_ceiling_c": 43.0
+  },
+  "gpu_families": [
+    {
+      "family": "Adreno",
+      "representative_models": ["Adreno 619", "Adreno 710", "Adreno 730", "Adreno 750", "Adreno 830"],
+      "provisional_default_profile": "balanced",
+      "provisional_memory_tier_range": [0, 6],
+      "provisional_fog_density_multiplier": 1.0,
+      "notes": "Strong tile-based Vulkan performance on 7xx/8xx; mid/entry 6xx benefits from Potato/Thermal-Safe and reduced reflections."
+    },
+    {
+      "family": "Mali",
+      "representative_models": ["Mali-G57 MC2", "Mali-G68 MC4", "Mali-G610 MC6", "Mali-G615 MC6", "Mali-G715 MC11"],
+      "provisional_default_profile": "low",
+      "provisional_memory_tier_range": [0, 4],
+      "provisional_fog_density_multiplier": 0.9,
+      "notes": "Lower-core-count Mali GPUs are more sensitive to volumetric fog overdraw and high water wave octaves."
+    },
+    {
+      "family": "Immortalis",
+      "representative_models": ["Immortalis-G715", "Immortalis-G720 MC12", "Immortalis-G925"],
+      "provisional_default_profile": "high",
+      "provisional_memory_tier_range": [3, 6],
+      "provisional_fog_density_multiplier": 1.0,
+      "notes": "High shader throughput; verify sustained 25-minute thermal soak before promoting Ultra over High."
+    },
+    {
+      "family": "Xclipse",
+      "representative_models": ["Xclipse 530", "Xclipse 920", "Xclipse 940", "Xclipse 950"],
+      "provisional_default_profile": "balanced",
+      "provisional_memory_tier_range": [1, 5],
+      "provisional_fog_density_multiplier": 0.95,
+      "notes": "RDNA-derived mobile architecture; validate Vulkan volumetric fog and thermal headroom on target Exynos firmware."
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "format_version": "1.21.120",
+  "dimensions": {
+    "overworld": {
+      "identifier": "aurelia_cinematic:overworld_color_grading",
+      "midtones": {
+        "contrast": [1.05, 1.05, 1.06],
+        "gain": [1.02, 1.01, 1.0],
+        "gamma": [1.0, 1.0, 1.01],
+        "offset": [0.0, 0.0, 0.002],
+        "saturation": [1.08, 1.07, 1.09]
+      },
+      "highlights": {
+        "highlightsMin": 1.65,
+        "contrast": [1.02, 1.01, 1.0],
+        "gain": [1.03, 1.01, 0.98],
+        "gamma": [1.0, 1.0, 1.0],
+        "offset": [0.0, 0.0, 0.0],
+        "saturation": [0.96, 0.96, 0.95]
+      },
+      "shadows": {
+        "shadowsMax": 0.24,
+        "contrast": [1.02, 1.02, 1.04],
+        "gain": [0.97, 0.99, 1.03],
+        "gamma": [1.01, 1.01, 1.0],
+        "offset": [0.0, 0.002, 0.005],
+        "saturation": [0.98, 1.0, 1.05]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 6350.0,
+        "type": "color_temperature"
+      }
+    },
+    "nether": {
+      "identifier": "aurelia_cinematic:nether_color_grading",
+      "midtones": {
+        "contrast": [1.07, 1.05, 1.04],
+        "gain": [1.02, 0.98, 0.96],
+        "gamma": [1.0, 1.01, 1.02],
+        "offset": [0.004, 0.001, 0.002],
+        "saturation": [1.02, 1.04, 1.12]
+      },
+      "highlights": {
+        "highlightsMin": 1.45,
+        "contrast": [0.98, 0.99, 1.0],
+        "gain": [0.94, 0.96, 1.02],
+        "gamma": [1.02, 1.01, 1.0],
+        "offset": [0.0, 0.0, 0.0],
+        "saturation": [0.88, 0.92, 1.05]
+      },
+      "shadows": {
+        "shadowsMax": 0.28,
+        "contrast": [1.01, 1.02, 1.03],
+        "gain": [1.03, 1.04, 1.06],
+        "gamma": [0.98, 0.98, 0.97],
+        "offset": [0.008, 0.007, 0.009],
+        "saturation": [0.92, 0.96, 1.04]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 5400.0,
+        "type": "color_temperature"
+      }
+    },
+    "end": {
+      "identifier": "aurelia_cinematic:end_color_grading",
+      "midtones": {
+        "contrast": [1.09, 1.08, 1.11],
+        "gain": [1.01, 1.0, 1.04],
+        "gamma": [1.0, 1.0, 0.99],
+        "offset": [0.002, 0.001, 0.005],
+        "saturation": [1.04, 1.02, 1.12]
+      },
+      "highlights": {
+        "highlightsMin": 1.55,
+        "contrast": [1.03, 1.02, 1.04],
+        "gain": [1.02, 1.01, 1.05],
+        "gamma": [1.0, 1.0, 1.0],
+        "offset": [0.0, 0.0, 0.0],
+        "saturation": [0.98, 0.98, 1.04]
+      },
+      "shadows": {
+        "shadowsMax": 0.25,
+        "contrast": [1.04, 1.03, 1.06],
+        "gain": [1.02, 1.01, 1.06],
+        "gamma": [0.97, 0.98, 0.96],
+        "offset": [0.006, 0.005, 0.011],
+        "saturation": [0.96, 0.96, 1.08]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 7100.0,
+        "type": "color_temperature"
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_overworld_ocean"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.74,
+        "fog_end": 1.0,
+        "fog_color": "#A8CEF0",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 46.0,
+        "fog_color": "#144F7A",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 0.24,
+        "fog_end": 0.84,
+        "fog_color": "#6B7E94",
+        "render_distance_type": "render"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.0042,
+          "zero_density_height": 185.0,
+          "max_density_height": 62.0
+        },
+        "water": {
+          "max_density": 0.11,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.014,
+            0.019,
+            0.026
+          ],
+          "absorption": [
+            0.0008,
+            0.0008,
+            0.0008
+          ]
+        },
+        "water": {
+          "scattering": [
+            0.012,
+            0.028,
+            0.042
+          ],
+          "absorption": [
+            0.19,
+            0.062,
+            0.042
+          ]
+        }
+      }
+    }
+  }
+}

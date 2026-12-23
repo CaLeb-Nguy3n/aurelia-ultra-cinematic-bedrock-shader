@@ -1,0 +1,25 @@
+{
+  "dimension": "end",
+  "biomes": [
+    {
+      "biome_id": "minecraft:the_end",
+      "file_stem": "the_end",
+      "sky_color": "#0B0617",
+      "water_surface_color": "#3D2B66",
+      "water_surface_transparency": 0.48,
+      "fog_id": "aurelia_cinematic:fog_the_end",
+      "water_profile": "end_void",
+      "distance_fog": {
+        "air": { "fog_start": 0.36, "fog_end": 0.96, "fog_color": "#1E1133", "render_distance_type": "render" },
+        "water": { "fog_start": 0.0, "fog_end": 26.0, "fog_color": "#281A45", "render_distance_type": "fixed" }
+      },
+      "volumetric_fog": {
+        "air_max_density": 0.0055,
+        "air_zero_height": 140.0,
+        "air_max_height": 20.0,
+        "air_scattering": [0.014, 0.008, 0.024],
+        "air_absorption": [0.004, 0.005, 0.002]
+      }
+    }
+  ]
+}

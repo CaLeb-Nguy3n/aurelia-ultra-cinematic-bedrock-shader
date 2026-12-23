@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_nether_wastes"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.18,
+        "fog_end": 0.82,
+        "fog_color": "#451B14",
+        "render_distance_type": "render"
+      },
+      "lava": {
+        "fog_start": 0.0,
+        "fog_end": 3.5,
+        "fog_color": "#C24A16",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

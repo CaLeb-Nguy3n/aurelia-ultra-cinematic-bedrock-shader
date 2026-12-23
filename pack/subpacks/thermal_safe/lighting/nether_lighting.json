@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:lighting_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:nether_lighting"
+    },
+    "directional_lights": {
+      "orbital": {
+        "sun": {
+          "illuminance": 2600.0,
+          "color": "#E6804A"
+        },
+        "moon": {
+          "illuminance": 1400.0,
+          "color": "#B8523A"
+        }
+      }
+    },
+    "emissive": {
+      "desaturation": 0.26
+    },
+    "ambient": {
+      "illuminance": 0.14,
+      "color": "#5C2F28"
+    },
+    "sky": {
+      "intensity": 0.3444
+    }
+  }
+}

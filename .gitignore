@@ -1,0 +1,20 @@
+# Build staging and generated distribution artifacts
+build/
+dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local environment secrets (never commit)
+.env
+.env.*
+!.env.example

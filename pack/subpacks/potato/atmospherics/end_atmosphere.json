@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:atmosphere_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:end_atmosphere"
+    },
+    "horizon_blend_stops": {
+      "min": -0.06,
+      "start": 0.04,
+      "mie_start": 0.16,
+      "max": 0.68
+    },
+    "rayleigh_strength": 0.1836,
+    "sun_mie_strength": 0.1512,
+    "moon_mie_strength": 0.243,
+    "sun_glare_shape": 1.15,
+    "sky_zenith_color": "#07040F",
+    "sky_horizon_color": "#2A1845"
+  }
+}

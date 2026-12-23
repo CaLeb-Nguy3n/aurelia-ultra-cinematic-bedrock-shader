@@ -1,0 +1,67 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "aurelia_cinematic:fog_overworld_jungle"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.58,
+        "fog_end": 1.0,
+        "fog_color": "#A8CCB8",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 0.0,
+        "fog_end": 30.0,
+        "fog_color": "#1C6E66",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 0.2,
+        "fog_end": 0.78,
+        "fog_color": "#6E8A7E",
+        "render_distance_type": "render"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.0059,
+          "zero_density_height": 152.0,
+          "max_density_height": 64.0
+        },
+        "water": {
+          "max_density": 0.16,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.014,
+            0.0187,
+            0.0156
+          ],
+          "absorption": [
+            0.0012,
+            0.0008,
+            0.0014
+          ]
+        },
+        "water": {
+          "scattering": [
+            0.016,
+            0.032,
+            0.028
+          ],
+          "absorption": [
+            0.17,
+            0.062,
+            0.074
+          ]
+        }
+      }
+    }
+  }
+}

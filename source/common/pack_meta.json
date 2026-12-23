@@ -1,0 +1,20 @@
+{
+  "project_name": "Aurelia Ultra Cinematic Bedrock Shader",
+  "slug": "aurelia-ultra-cinematic-bedrock-shader",
+  "namespace": "aurelia_cinematic",
+  "version": [1, 1, 0],
+  "version_string": "1.1.0",
+  "min_engine_version": [1, 21, 120],
+  "target_pipeline": "vibrant-visuals-pbr",
+  "fallback_pipeline": "renderdragon-vanilla-fog-textures",
+  "default_profile": "balanced",
+  "author": "Aurelia Visual Engineering",
+  "license": "MIT",
+  "uuid_namespace": "c3e91a40-5b8d-4e72-a10f-6d2c84b9e315",
+  "header_uuid": "a6d42f81-9c13-4b57-8e20-3f7a19c5d408",
+  "module_uuid": "d8b15e24-7a69-4c31-9f48-2e0c6b83a719",
+  "capabilities": [
+    "pbr"
+  ],
+  "description": "Android-optimized Vibrant Visuals (PBR/Deferred) cinematic visual pack for Overworld, Nether, and The End with architectural PBR texture sets and vanilla RenderDragon fallback."
+}
